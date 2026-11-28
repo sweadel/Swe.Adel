@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Wire | السلك الذهبي لتجارة المعدات الإلكترونية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            400: '#E5C158',
+                            500: '#D4AF37',
+                            600: '#B59124',
+                        },
+                        dark: {
+                            900: '#090D16',
+                            800: '#111827',
+                            700: '#1E293B'
+                        }
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        en: ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Cairo', sans-serif; background-color: #090D16; color: #F8FAFC; }
+        .gold-gradient { background: linear-gradient(135deg, #E5C158 0%, #D4AF37 50%, #9E7B1C 100%); }
+        .gold-text { background: linear-gradient(135deg, #F3D578 0%, #D4AF37 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .grid-bg {
+            background-image: radial-gradient(rgba(212, 175, 55, 0.12) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+    </style>
+</head>
+<body class="grid-bg">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-dark-900/90 backdrop-blur-md border-b border-gold-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-lg gold-gradient flex items-center justify-center text-dark-900 font-en font-extrabold text-xl shadow-lg shadow-gold-500/20">
+                        GW
+                    </div>
+                    <div>
+                        <span class="font-en font-bold text-xl tracking-wide text-white block leading-none">Golden Wire</span>
+                        <span class="text-xs text-gold-400 font-semibold">السلك الذهبي لتجارة المعدات الإلكترونية</span>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-300">
+                    <a href="#services" class="hover:text-gold-400 transition">خدماتنا</a>
+                    <a href="#equipment" class="hover:text-gold-400 transition">تجهيزاتنا الهندسية</a>
+                    <a href="#projects" class="hover:text-gold-400 transition">مجالات العمل</a>
+                    <a href="#quote" class="px-5 py-2.5 rounded-lg gold-gradient text-dark-900 font-bold hover:opacity-90 transition shadow-md">
+                        اطلب معاينة وعرض سعر
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/30 text-gold-400 text-xs font-bold mb-6">
+                    <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+                    حلول هندسية متكاملة في الأردن • B2B & B2C
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight mb-6">
+                    بنية تحتية ذكية، <span class="gold-text">طاقة مستدامة</span>، وحماية بلا توقف
+                </h1>
+                <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                    نقدم في <strong>السلك الذهبي (Golden Wire)</strong> حلولاً متكاملة لتمديد شبكات الإنترنت والفايبر، تجهيز غرف السيرفرات، أنظمة المراقبة CCTV، التكييف المركزي، والمولدات الكهربائية وأنظمة UPS بأعلى المعايير الهندسية.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#quote" class="px-8 py-4 rounded-xl gold-gradient text-dark-900 font-bold text-base hover:scale-105 transition shadow-lg shadow-gold-500/20">
+                        <i class="fa-solid fa-file-invoice ml-2"></i> اطلب عرض سعر لمشروعك
+                    </a>
+                    <a href="#services" class="px-8 py-4 rounded-xl bg-dark-800 border border-gray-700 hover:border-gold-500/50 text-white font-bold text-base transition">
+                        استكشف خدماتنا
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Visual Card -->
+            <div class="bg-dark-800/80 border border-gold-500/20 rounded-2xl p-8 backdrop-blur-sm shadow-2xl">
+                <div class="flex items-center justify-between border-b border-gray-800 pb-4 mb-6">
+                    <span class="text-sm font-bold text-gold-400">معايير الفحص والاعتماد</span>
+                    <span class="font-en text-xs bg-dark-900 px-3 py-1 rounded text-gray-400">ISO / TIA-568</span>
+                </div>
+                <div class="space-y-4">
+                    <div class="p-4 rounded-xl bg-dark-900/90 border border-gray-800 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white">فحص واعتماد الشبكات (Fluke DSX-8000)</h3>
+                            <p class="text-xs text-gray-400">شهادات فحص معتمدة لكوابل Cat6 / Cat6A / Cat7 / Fiber</p>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-dark-900/90 border border-gray-800 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white">استمرارية الطاقة (Generators & UPS)</h3>
+                            <p class="text-xs text-gray-400">حماية غرف السيرفرات والمنشآت من انقطاع التيار</p>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-dark-900/90 border border-gray-800 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-snowflake"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white">تكييف مركزي دقيق (HVAC & Data Centers)</h3>
+                            <p class="text-xs text-gray-400">توريد وتركيب أنظمة التكييف للمباني وغرف الخوادم</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-dark-800/50 border-y border-gray-800/80 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-gold-400 font-bold text-sm tracking-wider">حلول متكاملة تحت سقف واحد</span>
+                <h2 class="text-3xl sm:text-4xl font-black mt-2 mb-4">خدماتنا الهندسية والفنية</h2>
+                <p class="text-gray-400 text-sm">ننفذ المشاريع من مرحلة التصميم والتوريد وحتى التركيب، الفحص، وعقود الصيانة الدورية.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-dark-900 border border-gray-800 hover:border-gold-500/50 rounded-2xl p-6 transition group">
+                    <div class="w-14 h-14 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">الشبكات وغرف السيرفرات</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        تمديد الشبكات الهيكلية (Cat6 - Cat8)، لحام الألياف الضوئية (Fiber Optics)، وتجهيز وتنظيم كبائن الاتصالات ومراكز البيانات.
+                    </p>
+                    <ul class="text-xs text-gray-300 space-y-2 border-t border-gray-800 pt-4">
+                        <li><i class="fa-solid fa-check text-gold-400 ml-1"></i> لحام فايبر بأجهزة Fujikura</li>
+                        <li><i class="fa-solid fa-check text-gold-400 ml-1"></i> تجهيز Data Centers متكاملة</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-dark-900 border border-gray-800 hover:border-gold-500/50 rounded-2xl p-6 transition group">
+                    <div class="w-14 h-14 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">الكاميرات والتيار الخفيف</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        تركيب وبرمجة أنظمة المراقبة الذكية (IP & Analog CCTV)، أنظمة التحكم بالدخول (Access Control)، والربط السحابي.
+                    </p>
+                    <ul class="text-xs text-gray-300 space-y-2 border-t border-gray-800 pt-4">
+                        <li><i class="fa-solid fa-check text-gold-400 ml-1"></i> مراقبة عالية الدقة 4K وليلية</li>
+                        <li><i class="fa-solid fa-check text-gold-400 ml-1"></i> أنظمة بصمة وحضور وانصراف</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-dark-900 border border-gray-800 hover:border-gold-500/50 rounded-2xl p-6 transition group">
+                    <div class="w-14 h-14 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">التكييف المركزي</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        توريد، تركيب، وصيانة أنظمة التكييف المركزي للمنشآت التجارية، الشركات، الفلل، وأنظمة التبريد الدقيقة لغرف السيرفرات.
+                    </p>
+                    <ul class="text-xs text-gray-300 space-y-2 border-t border-gray-800 pt-4">
+                        <li><i class="fa-solid fa-check text-gold-400 ml-1"></i> أنظمة VRF و Ducted Split</li>
+                        <li><i class="fa-solid fa-check text-gold-400 ml-1"></i> عقود صيانة وقائية دورية</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-dark-900 border border-gray-800 hover:border-gold-500/50 rounded-2xl p-6 transition group">
+                    <div class="w-14 h-14 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-car-battery"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">المولدات وأنظمة UPS</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        توريد وتركيب المولدات الكهربائية ولوحات التحويل الأوتوماتيكي (ATS)، وأنظمة الطاقة غير المنقطعة (UPS) بقدرات مختلفة.
+                    </p>
+                    <ul class="text-xs text-gray-300 space-y-2 border-t border-gray-800 pt-4">
+                        <li><i class="fa-solid fa-check text-gold-400 ml-1"></i> حلول Online UPS للشركات</li>
+                        <li><i class="fa-solid fa-check text-gold-400 ml-1"></i> تمديدات القوى ولوحات التوزيع</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Highlight -->
+    <section id="equipment" class="py-16 px-4">
+        <div class="max-w-7xl mx-auto bg-gradient-to-l from-dark-800 to-dark-900 border border-gold-500/30 rounded-3xl p-8 md:p-12">
+            <div class="grid md:grid-cols-3 gap-8 items-center">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl sm:text-3xl font-black mb-3">نعمل بأحدث أجهزة الفحص واللحام العالمية</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        نضمن لعملائنا جودة التنفيذ بالأرقام والقياسات الدقيقة عبر امتلاكنا لأحدث أجهزة فحص الشبكات ولحام الألياف الضوئية المعتمدة عالمياً.
+                    </p>
+                    <div class="flex flex-wrap gap-3 font-en text-xs font-bold">
+                        <span class="px-4 py-2 rounded-lg bg-dark-900 border border-gold-500/40 text-gold-400">Fluke DSX-8000</span>
+                        <span class="px-4 py-2 rounded-lg bg-dark-900 border border-gold-500/40 text-gold-400">Fujikura FSM-70R+</span>
+                        <span class="px-4 py-2 rounded-lg bg-dark-900 border border-gold-500/40 text-gold-400">FITEL S178</span>
+                    </div>
+                </div>
+                <div class="text-center md:text-left">
+                    <div class="inline-block p-6 rounded-2xl bg-dark-900/90 border border-gray-800">
+                        <div class="text-4xl font-black gold-text mb-1">100%</div>
+                        <div class="text-xs text-gray-400 font-bold">فحص واعتماد كافة نقاط الشبكة</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Request Form -->
+    <section id="quote" class="py-20 px-4">
+        <div class="max-w-3xl mx-auto bg-dark-800 border border-gray-800 rounded-3xl p-8 sm:p-10 shadow-2xl">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-black mb-2">اطلب معاينة فنية أو عرض سعر</h2>
+                <p class="text-gray-400 text-sm">حدد الخدمات المطلوبة وسيتواصل معك فريقنا الهندسي خلال 24 ساعة</p>
+            </div>
+
+            <form id="quoteForm" class="space-y-6">
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-300 mb-2">الاسم / اسم الشركة</label>
+                        <input type="text" id="clientName" required placeholder="مثال: شركة الأفق الهندسية" class="w-full px-4 py-3 rounded-xl bg-dark-900 border border-gray-700 focus:border-gold-500 focus:outline-none text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-300 mb-2">رقم الهاتف / واتساب</label>
+                        <input type="tel" id="clientPhone" required placeholder="07XXXXXXXX" class="w-full px-4 py-3 rounded-xl bg-dark-900 border border-gray-700 focus:border-gold-500 focus:outline-none text-sm text-left" dir="ltr">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-gray-300 mb-2">الخدمات المطلوبة (يمكنك اختيار أكثر من خدمة)</label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-bold">
+                        <label class="cursor-pointer">
+                            <input type="checkbox" name="service" value="شبكات وفايبر" class="peer hidden">
+                            <div class="p-3 text-center rounded-xl bg-dark-900 border border-gray-700 peer-checked:border-gold-500 peer-checked:bg-gold-500/10 peer-checked:text-gold-400 transition">
+                                شبكات وفايبر
+                            </div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="checkbox" name="service" value="كاميرات مراقبة" class="peer hidden">
+                            <div class="p-3 text-center rounded-xl bg-dark-900 border border-gray-700 peer-checked:border-gold-500 peer-checked:bg-gold-500/10 peer-checked:text-gold-400 transition">
+                                كاميرات مراقبة
+                            </div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="checkbox" name="service" value="تكييف مركزي" class="peer hidden">
+                            <div class="p-3 text-center rounded-xl bg-dark-900 border border-gray-700 peer-checked:border-gold-500 peer-checked:bg-gold-500/10 peer-checked:text-gold-400 transition">
+                                تكييف مركزي
+                            </div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="checkbox" name="service" value="مولدات و UPS" class="peer hidden">
+                            <div class="p-3 text-center rounded-xl bg-dark-900 border border-gray-700 peer-checked:border-gold-500 peer-checked:bg-gold-500/10 peer-checked:text-gold-400 transition">
+                                مولدات & UPS
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-gray-300 mb-2">تفاصيل المشروع والموقع</label>
+                    <textarea id="projectDetails" rows="3" placeholder="اذكر المحافظة، نوع المبنى، أو أي تفاصيل إضافية..." class="w-full px-4 py-3 rounded-xl bg-dark-900 border border-gray-700 focus:border-gold-500 focus:outline-none text-sm"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 rounded-xl gold-gradient text-dark-900 font-black text-base hover:opacity-95 transition shadow-lg">
+                    إرسال الطلب عبر واتساب <i class="fa-brands fa-whatsapp mr-2 text-lg"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-900 border-t border-gray-800 py-10 px-4 text-center text-xs text-gray-500">
+        <div class="max-w-7xl mx-auto">
+            <p class="text-gray-300 font-bold text-sm mb-2">Golden Wire - السلك الذهبي لتجارة المعدات الإلكترونية</p>
+            <p class="mb-4">المملكة الأردنية الهاشمية • شبكات الإنترنت • أنظمة المراقبة • التكييف المركزي • المولدات و UPS</p>
+            <p>© 2026 جميع الحقوق محفوظة لـ Golden Wire</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('clientName').value;
+            const phone = document.getElementById('clientPhone').value;
+            const details = document.getElementById('projectDetails').value;
+            const services = Array.from(document.querySelectorAll('input[name="service"]:checked')).map(el => el.value).join('، ') || 'استشارة عامة';
+
+            const message = `مرحباً Golden Wire، أرغب بطلب عرض سعر/معاينة:%0A*الاسم/الشركة:* ${name}%0A*الهاتف:* ${phone}%0A*الخدمات:* ${services}%0A*التفاصيل:* ${details}`;
+            
+            // ضع رقم واتساب الشركة هنا بصيغة دولية بدون +
+            const companyWhatsApp = "962790000000"; 
+            window.open(`https://wa.me/${companyWhatsApp}?text=${message}`, '_blank');
+        });
+    </script>
+</body>
+</html>
