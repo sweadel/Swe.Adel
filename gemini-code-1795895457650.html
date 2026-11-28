@@ -48,7 +48,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <!-- Brand Logo -->
-                <div class="flex items-center gap-3">
+                <a href="#" class="flex items-center gap-3">
+                    <!-- استبدل هذا المربع بصورة الشعار الشفاف: <img src="logo.png" alt="Golden Wire" class="h-12 w-auto"> -->
                     <div class="w-11 h-11 rounded-lg gold-gradient flex items-center justify-center text-dark-900 font-en font-extrabold text-xl shadow-lg shadow-gold-500/20">
                         GW
                     </div>
@@ -56,18 +57,31 @@
                         <span class="font-en font-bold text-xl tracking-wide text-white block leading-none">Golden Wire</span>
                         <span class="text-xs text-gold-400 font-semibold">السلك الذهبي لتجارة المعدات الإلكترونية</span>
                     </div>
-                </div>
+                </a>
 
-                <!-- Links -->
+                <!-- Desktop Links -->
                 <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-300">
                     <a href="#services" class="hover:text-gold-400 transition">خدماتنا</a>
                     <a href="#equipment" class="hover:text-gold-400 transition">تجهيزاتنا الهندسية</a>
-                    <a href="#projects" class="hover:text-gold-400 transition">مجالات العمل</a>
+                    <a href="#projects" class="hover:text-gold-400 transition">معرض الأعمال</a>
                     <a href="#quote" class="px-5 py-2.5 rounded-lg gold-gradient text-dark-900 font-bold hover:opacity-90 transition shadow-md">
                         اطلب معاينة وعرض سعر
                     </a>
                 </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menuBtn" class="md:hidden text-gold-400 text-2xl focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
             </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-dark-800 border-b border-gold-500/20 px-4 pt-2 pb-4 space-y-3 text-sm font-semibold">
+            <a href="#services" class="block py-2 text-gray-300 hover:text-gold-400">خدماتنا</a>
+            <a href="#equipment" class="block py-2 text-gray-300 hover:text-gold-400">تجهيزاتنا الهندسية</a>
+            <a href="#projects" class="block py-2 text-gray-300 hover:text-gold-400">معرض الأعمال</a>
+            <a href="#quote" class="block py-2.5 text-center rounded-lg gold-gradient text-dark-900 font-bold">اطلب معاينة وعرض سعر</a>
         </div>
     </nav>
 
@@ -89,8 +103,8 @@
                     <a href="#quote" class="px-8 py-4 rounded-xl gold-gradient text-dark-900 font-bold text-base hover:scale-105 transition shadow-lg shadow-gold-500/20">
                         <i class="fa-solid fa-file-invoice ml-2"></i> اطلب عرض سعر لمشروعك
                     </a>
-                    <a href="#services" class="px-8 py-4 rounded-xl bg-dark-800 border border-gray-700 hover:border-gold-500/50 text-white font-bold text-base transition">
-                        استكشف خدماتنا
+                    <a href="#projects" class="px-8 py-4 rounded-xl bg-dark-800 border border-gray-700 hover:border-gold-500/50 text-white font-bold text-base transition">
+                        شاهد أعمالنا
                     </a>
                 </div>
             </div>
@@ -103,7 +117,7 @@
                 </div>
                 <div class="space-y-4">
                     <div class="p-4 rounded-xl bg-dark-900/90 border border-gray-800 flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl">
+                        <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl shrink-0">
                             <i class="fa-solid fa-network-wired"></i>
                         </div>
                         <div>
@@ -112,7 +126,7 @@
                         </div>
                     </div>
                     <div class="p-4 rounded-xl bg-dark-900/90 border border-gray-800 flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl">
+                        <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl shrink-0">
                             <i class="fa-solid fa-bolt"></i>
                         </div>
                         <div>
@@ -121,7 +135,7 @@
                         </div>
                     </div>
                     <div class="p-4 rounded-xl bg-dark-900/90 border border-gray-800 flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl">
+                        <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl shrink-0">
                             <i class="fa-solid fa-snowflake"></i>
                         </div>
                         <div>
@@ -232,6 +246,102 @@
         </div>
     </section>
 
+    <!-- Technology Partners Strip -->
+    <section class="py-10 border-y border-gray-800/80 bg-dark-900/60 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-xs font-bold text-gray-500 uppercase tracking-widest mb-6">نعتمد أحدث الأنظمة والمعدات العالمية في مشاريعنا</p>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-14 font-en font-extrabold text-lg text-gray-400">
+                <span class="hover:text-gold-400 transition">DATWYLER</span>
+                <span class="hover:text-gold-400 transition">Juniper <span class="text-xs font-normal">NETWORKS</span></span>
+                <span class="hover:text-gold-400 transition">dahua</span>
+                <span class="hover:text-gold-400 transition">tp-link <span class="text-xs font-normal">JetStream</span></span>
+                <span class="hover:text-gold-400 transition">FLUKE</span>
+                <span class="hover:text-gold-400 transition">Fujikura</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Projects Section -->
+    <section id="projects" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-12 gap-6">
+                <div class="text-center md:text-right">
+                    <span class="text-gold-400 font-bold text-sm">أعمالنا على أرض الواقع</span>
+                    <h2 class="text-3xl sm:text-4xl font-black mt-1">معرض المشاريع المنفذة</h2>
+                </div>
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap justify-center gap-2 text-xs font-bold" id="portfolioFilters">
+                    <button onclick="filterProjects('all', this)" class="filter-btn px-4 py-2 rounded-lg gold-gradient text-dark-900">الكل</button>
+                    <button onclick="filterProjects('network', this)" class="filter-btn px-4 py-2 rounded-lg bg-dark-800 border border-gray-700 text-gray-300 hover:border-gold-500">الشبكات والفايبر</button>
+                    <button onclick="filterProjects('cctv', this)" class="filter-btn px-4 py-2 rounded-lg bg-dark-800 border border-gray-700 text-gray-300 hover:border-gold-500">كاميرات و UPS</button>
+                </div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="project-card network bg-dark-800 border border-gray-800 rounded-2xl overflow-hidden group hover:border-gold-500/50 transition">
+                    <div class="h-64 overflow-hidden relative bg-dark-900">
+                        <img src="projects/rack-full.jpg" alt="تجهيز كابينة شبكات رئيسية" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-dark-900/90 text-gold-400 text-xs font-bold border border-gold-500/30">شبكات هيكلية</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-white mb-2">تجهيز وتنظيم كابينة شبكات مركزية</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">تمديد وترتيب لوحات التوزيع (Patch Panels) مع ربط الألياف الضوئية ومنظمات الكوابل وفق المعايير القياسية.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card network bg-dark-800 border border-gray-800 rounded-2xl overflow-hidden group hover:border-gold-500/50 transition">
+                    <div class="h-64 overflow-hidden relative bg-dark-900">
+                        <img src="projects/rack-juniper.jpg" alt="سويتش Juniper ولوحات Datwyler" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-dark-900/90 text-gold-400 text-xs font-bold border border-gold-500/30">فايبر وسيرفرات</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-white mb-2">ربط سويتشات Juniper ولوحات Datwyler</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">تركيب لوحات Datwyler السويسرية وربطها مع سويتشات Juniper عبر وصلات الفايبر مع ترقيم كامل لكافة النقاط.</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card cctv network bg-dark-800 border border-gray-800 rounded-2xl overflow-hidden group hover:border-gold-500/50 transition">
+                    <div class="h-64 overflow-hidden relative bg-dark-900">
+                        <img src="projects/rack-cctv-ups.jpg" alt="كابينة شبكات وكاميرات مع UPS" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-dark-900/90 text-gold-400 text-xs font-bold border border-gold-500/30">حل متكامل + UPS</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-white mb-2">كابينة متكاملة (PoE + NVR + UPS)</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">دمج سويتش TP-Link JetStream مع جهاز تسجيل الكاميرات ووحدة طاقة احتياطية UPS داخل كابينة e-Cabinets مبردة.</p>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card cctv bg-dark-800 border border-gray-800 rounded-2xl overflow-hidden group hover:border-gold-500/50 transition">
+                    <div class="h-64 overflow-hidden relative bg-dark-900">
+                        <img src="projects/cam-dahua.jpg" alt="تركيب كاميرات مراقبة Dahua" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-dark-900/90 text-gold-400 text-xs font-bold border border-gold-500/30">أنظمة المراقبة</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-white mb-2">تركيب كاميرات مراقبة Dahua IP</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">تركيب كاميرات مراقبة عالية الدقة مع علب حماية للوصلات (Junction Boxes) وترقيم مخصص لسهولة الصيانة.</p>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card network bg-dark-800 border border-gray-800 rounded-2xl overflow-hidden group hover:border-gold-500/50 transition">
+                    <div class="h-64 overflow-hidden relative bg-dark-900">
+                        <img src="projects/rack-closed.jpg" alt="التشطيب النهائي لكابينة الشبكة" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-dark-900/90 text-gold-400 text-xs font-bold border border-gold-500/30">تشطيب وتمديدات</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-white mb-2">تشطيب الكابينة الجدارية والترنكات</h3>
+                        <p class="text-xs text-gray-400 leading-relaxed">تثبيت آمن ومغلق للكابينة الجدارية مع إخفاء كامل المسارات داخل ترنكات PVC متناسقة مع ديكور الموقع.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Quote Request Form -->
     <section id="quote" class="py-20 px-4">
         <div class="max-w-3xl mx-auto bg-dark-800 border border-gray-800 rounded-3xl p-8 sm:p-10 shadow-2xl">
@@ -303,7 +413,40 @@
         </div>
     </footer>
 
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/962790000000" target="_blank" title="تواصل معنا عبر واتساب" class="fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 text-white flex items-center justify-center text-3xl shadow-xl hover:scale-110 transition">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
     <script>
+        // Toggle Mobile Menu
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Filter Projects
+        function filterProjects(category, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.className = 'filter-btn px-4 py-2 rounded-lg bg-dark-800 border border-gray-700 text-gray-300 hover:border-gold-500';
+            });
+            btn.className = 'filter-btn px-4 py-2 rounded-lg gold-gradient text-dark-900';
+
+            document.querySelectorAll('.project-card').forEach(card => {
+                if (category === 'all' || card.classList.contains(category)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // WhatsApp Quote Form
+        const companyWhatsApp = "962790000000"; // استبدل برقم الشركة الفعلي
         document.getElementById('quoteForm').addEventListener('submit', function(e) {
             e.preventDefault();
             const name = document.getElementById('clientName').value;
@@ -312,9 +455,6 @@
             const services = Array.from(document.querySelectorAll('input[name="service"]:checked')).map(el => el.value).join('، ') || 'استشارة عامة';
 
             const message = `مرحباً Golden Wire، أرغب بطلب عرض سعر/معاينة:%0A*الاسم/الشركة:* ${name}%0A*الهاتف:* ${phone}%0A*الخدمات:* ${services}%0A*التفاصيل:* ${details}`;
-            
-            // ضع رقم واتساب الشركة هنا بصيغة دولية بدون +
-            const companyWhatsApp = "962790000000"; 
             window.open(`https://wa.me/${companyWhatsApp}?text=${message}`, '_blank');
         });
     </script>
